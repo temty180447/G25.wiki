@@ -1,6 +1,8 @@
 [ลิงค์สำหรับดาวน์โหลด Scratch + Teachable Machine ](https://drive.google.com/drive/folders/13p8tRDk2ZL7fTpbQxfkMNsjWDNyuEu7w?usp=sharing)
 
+**หน้าปก Fortune telling**
 ![หน้าปก  Fortune   telling](https://github.com/temty180447/G25/assets/141804527/87016497-c950-45a6-862a-23e117d94d57)
+
 ![How to play  Fortune   telling 2 1](https://github.com/temty180447/G25/assets/141804527/e2cf3f17-27ba-461f-b37e-865edf34152d)
 ![How to play Fortune   telling 2 2](https://github.com/temty180447/G25/assets/141804527/ee791417-5e9f-4d1c-8276-69ca7f20b88e)
 ![How to play Fortune   telling 2 3](https://github.com/temty180447/G25/assets/141804527/67e84d1f-36d5-4fb5-9224-0a1a7bc3fea3)
