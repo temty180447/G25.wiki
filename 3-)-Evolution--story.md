@@ -3,6 +3,7 @@ _**[ลิงค์ สำหรับ Scratch](https://scratch.mit.edu/projects
 **หน้าปก Evolution story**
 ![หน้าปก Evolution  story](https://github.com/temty180447/G25/assets/141804527/f117d216-8825-44e3-be8f-e1ec8a1e8eb7)
 
+**วิธีการเล่นเกมและคำอธิบายต่างๆของเกม Evolution story**
 ![How to play Evolution  story 1 1](https://github.com/temty180447/G25/assets/141804527/539cb7ae-ab6e-442f-b9f2-6de842a37805)
 ![How to play Evolution  story 1 2](https://github.com/temty180447/G25/assets/141804527/27fab114-7dc3-42d1-b609-8718fc223d92)
 ![How to play  Evolution  story 1 3](https://github.com/temty180447/G25/assets/141804527/6c742df3-517f-4d68-853d-f20e16132a54)
